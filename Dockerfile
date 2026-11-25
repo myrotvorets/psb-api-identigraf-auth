@@ -1,4 +1,4 @@
-FROM myrotvorets/node-build:latest@sha256:d654dc8cd8304c1cdaed6c83e0e3bb7608d7922805290309cde65f3265398144 AS build
+FROM myrotvorets/node-build:latest@sha256:b86ff1bb5d6f4beef614fe0614cd20cf26a48a837bceca16e8be6ba399ac33b4 AS build
 USER root
 WORKDIR /srv/service
 RUN chown nobody:nobody /srv/service
